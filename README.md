@@ -1,4 +1,4 @@
-# SocietySphere - Professional Society Management Portal
+# SocietySphere - Professional Society Management Application
 
 SocietySphere is a high-performance, mobile-first society management solution designed to streamline communication between residents and management committees. Built with Node.js, MongoDB, and React Native (Expo).
 
